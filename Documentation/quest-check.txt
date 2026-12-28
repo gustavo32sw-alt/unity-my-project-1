@@ -1,0 +1,52 @@
+OK
+      entrada: teclado ligado=True, W=False, foco=True, tempo x1
+OK    Q01 = Active (esperado Active)
+OK    Q02 = Locked (esperado Locked)
+OK    mapa bloqueado antes de Q01
+OK    Q01 = Completed (esperado Completed)
+OK    Q02 = Active (esperado Active)
+OK    mapa abre depois de Q01
+OK    Q02 = Active (esperado Active)
+OK    derrotou Alvo de treino
+OK    derrotou Alvo de treino
+OK    derrotou Alvo de treino
+OK    Q02 = Completed (esperado Completed)
+OK    Q03 = Active (esperado Active)
+OK    moedas pelo caminho train: 30
+OK    Q02 = Active (esperado Active)
+OK    coletou 4 de wood: 4
+OK    Q02 = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    wood saiu da bolsa na entrega
+OK    Q02 = Completed (esperado Completed)
+OK    Q03 = Active (esperado Active)
+OK    moedas pelo caminho wood: 30
+OK    Q02 = Active (esperado Active)
+OK    coletou 4 de herb: 4
+OK    Q02 = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    herb saiu da bolsa na entrega
+OK    Q02 = Completed (esperado Completed)
+OK    Q03 = Active (esperado Active)
+OK    moedas pelo caminho herb: 30
+OK    Q03 = Completed (esperado Completed)
+OK    Q04 = Active (esperado Active)
+OK    floresta no mapa
+OK    Q04 = Completed (esperado Completed)
+OK    Q05 = Active (esperado Active)
+OK    mina ainda fora do mapa
+OK    Q05 = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    Q05 = Completed (esperado Completed)
+OK    mina marcada no mapa
+OK    cristal entregue
+OK    moedas ao fim de Q05: 100 (esperado 100)
+OK    inimigos no NavMesh: 9/9
+OK    o inimigo persegue e acerta: vida 85
+OK    esquiva protege
+OK    proteção da esquiva termina
+OK    derrotou Eco azul
+OK    inimigo deixa fragmento
+OK    derrota leva à vila: (0.00, 16.05, -90.00)
+OK    derrota não tira nada
+OK    save novo começa do zero
+OK    recarregar recupera missões, bolsa, moedas e mapa
+OK    save ilegível é guardado e o jogo abre
+OK    console: 0 erros do jogo

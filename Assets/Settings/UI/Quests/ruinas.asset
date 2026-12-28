@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68263016f6f77f0409466027c24111cd, type: 3}
+  m_Name: ruinas
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Quests.QuestDefinition
+  questId: ruinas
+  title: As Runas de Kael'Thar
+  regionName: "Ru\xEDnas de Kael'Thar"
+  summary: "Eldric acredita que as runas das ru\xEDnas ao norte s\xE3o da era da Ruptura."
+  recommendedLevel: 5
+  prerequisiteQuestId: mina
+  giverNpcId: eldric
+  offerText: "As ru\xEDnas ao norte t\xEAm runas que ningu\xE9m copiou direito. V\xE1 at\xE9 a entrada e descreva o que vir. Sem poesia."
+  turnInText: "Tr\xEAs marcas, a mesma m\xE3o. Ent\xE3o a Ruptura come\xE7ou l\xE1."
+  objectives:
+  - type: 3
+    text: "Alcance a entrada das ru\xEDnas"
+    targetId: entrada_ruinas
+    count: 1
+  - type: 1
+    text: Investigue as runas
+    targetId: runa
+    count: 3
+  rewards:
+    xp: 250
+    gold: 80
+    items:
+    - displayName: "Tradu\xE7\xE3o de Eldric"
+      itemId: 
+      count: 1
+      icon: {fileID: 0}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f24a21d3b37be1744ae94985ff883d82, type: 3}
+  m_Name: Q04
+  m_EditorClassIdentifier: Assembly-CSharp::QuestDef
+  id: Q04
+  title: "Os ca\xE7adores ausentes"
+  description: "Dois ca\xE7adores n\xE3o voltaram. Procure sinais deles perto da bifurca\xE7\xE3o."
+  requires: Q03
+  anyObjective: 0
+  objectives:
+  - text: Examine os rastros
+    key: clue:tracks
+    count: 1
+    npc: 
+  - text: Encontre o acampamento
+    key: clue:camp
+    count: 1
+    npc: 
+  - text: "Leia o di\xE1rio do ca\xE7ador"
+    key: clue:journal
+    count: 1
+    npc: 
+  coins: 20
+  revealsLocation: 

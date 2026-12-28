@@ -1,0 +1,33 @@
+# Gerado pelo Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Bb]uild/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.slnx
+.vs/
+
+# Programas de terceiros e cópias locais
+/Tools/
+/Backups/
+*.bak
+*.bak.meta
+
+# Local credentials and editor state
+.vscode/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.db
+*.sqlite
+
+
+# Unity editor backups inside Assets
+/Assets/_Game/Backup/
+

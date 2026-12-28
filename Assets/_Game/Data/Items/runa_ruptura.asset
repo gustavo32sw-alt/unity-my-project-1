@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36cc8441b8bbef44e9e43168c60036bc, type: 3}
+  m_Name: runa_ruptura
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDef
+  id: runa_ruptura
+  displayName: Runa da Ruptura
+  description: Rachada ao meio, e ainda assim corta.
+  slot: 1
+  attack: 6
+  health: 0
+  mana: 0
+  speed: 0
+  icon: {fileID: 21300000, guid: 3831d5122e1cd4d46b3619582965d726, type: 3}

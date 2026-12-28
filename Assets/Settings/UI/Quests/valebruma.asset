@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68263016f6f77f0409466027c24111cd, type: 3}
+  m_Name: valebruma
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Quests.QuestDefinition
+  questId: valebruma
+  title: Rostos de Valebruma
+  regionName: Valebruma
+  summary: "Mira quer que voc\xEA conhe\xE7a os cantos da vila antes de sair por a\xED."
+  recommendedLevel: 1
+  prerequisiteQuestId: 
+  giverNpcId: mira
+  offerText: "Quem n\xE3o conhece a vila se perde nela. D\xEA uma volta: a ferraria, o ponto dos mercadores, a estalagem. E leia o aviso na casa do moleiro."
+  turnInText: "Agora voc\xEA sabe onde bater quando precisar. Tome, por ter ouvido at\xE9 o fim."
+  objectives:
+  - type: 2
+    text: Apresente-se ao ferreiro Borin
+    targetId: borin
+    count: 1
+  - type: 3
+    text: Visite o ponto dos mercadores
+    targetId: mercadores
+    count: 1
+  - type: 3
+    text: Encontre a estalagem
+    targetId: estalagem
+    count: 1
+  - type: 3
+    text: Leia o aviso da casa do moleiro
+    targetId: moleiro
+    count: 1
+  rewards:
+    xp: 60
+    gold: 15
+    items:
+    - displayName: Erva-bruma
+      itemId: herb
+      count: 2
+      icon: {fileID: 0}

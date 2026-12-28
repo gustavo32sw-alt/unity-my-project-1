@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a9b9d42cd1f27642bdcd57a93636747, type: 3}
+  m_Name: lyra
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDef
+  npc: lyra
+  displayName: Lyra
+  entries:
+  - quest: Q01
+    state: 2
+    lines:
+    - "Lyra, da guilda. Voc\xEA anda sem fazer barulho; isso \xE9 bom."
+    - "Os animais est\xE3o evitando a clareira. H\xE1 luz entre as \xE1rvores onde n\xE3o deveria haver."
+    - "Antes de olhar isso de perto, ganhe algumas moedas e a confian\xE7a da vila."
+  - quest: Q02
+    state: 2
+    lines:
+    - "O campo de treino fica a leste. Derrube tr\xEAs alvos e eu pago como se fosse servi\xE7o."
+  - quest: Q02
+    state: 3
+    lines:
+    - "Entregue o que juntou, ou v\xE1 treinar. As duas coisas servem."
+  - quest: Q03
+    state: 2
+    lines:
+    - "Passe pelo port\xE3o norte e siga at\xE9 a trilha se dividir. As criaturas l\xE1 mudaram: ataque e saia de perto."
+  - quest: Q04
+    state: 2
+    lines:
+    - "Dois ca\xE7adores sa\xEDram e n\xE3o voltaram. Procure rastros perto da bifurca\xE7\xE3o."
+  - quest: Q05
+    state: 2
+    lines:
+    - "Ent\xE3o eles viram a luz e foram atr\xE1s. Ache essa pedra."
+  - quest: Q05
+    state: 3
+    lines:
+    - "Eu n\xE3o toco nisso. Eldric, no arquivo, vai saber o que \xE9."
+  - quest: Q05
+    state: 4
+    lines:
+    - "Se h\xE1 gente viva, est\xE1 para os lados da mina. Vou montar uma busca."
+  fallback:
+  - "Olhos na linha das \xE1rvores. Sempre."

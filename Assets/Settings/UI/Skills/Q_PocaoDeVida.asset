@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfe477288713695498389534b67c0407, type: 3}
+  m_Name: Q_PocaoDeVida
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.UI.SkillDefinition
+  displayName: "Po\xE7\xE3o de Vida"
+  description: Um gole amargo que recupera 50 de vida.
+  key: Q
+  icon: {fileID: 21300000, guid: ff917abde84741c4a8753f9e792a5d1f, type: 3}
+  manaCost: 0
+  cooldown: 30
+  effect: 2
+  amount: 50

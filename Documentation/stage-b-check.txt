@@ -1,0 +1,11 @@
+OK    caravana-praça-portão: inclinação máx 6,9°
+OK    praça-ferraria: inclinação máx 5,7°
+OK    praça-taverna: inclinação máx 0,0°
+FALHA portão-mina: inclinação máx 25,7°
+  bloqueio em (87,162): Matilha do Lobo Branco/Lobo_Branco_Lider
+  bloqueio em (88,163): Matilha do Lobo Branco/Lobo_Branco_Lider
+  bloqueio em (88,163): Matilha do Lobo Branco/Lobo_Branco_Lider
+  bloqueio em (88,163): Matilha do Lobo Branco/Lobo_Branco_Lider
+OK    floresta-ruínas: inclinação máx 35,8°
+OK    praça-mercado: inclinação máx 7,4°
+OK    rua do anel: inclinação máx 15,7°

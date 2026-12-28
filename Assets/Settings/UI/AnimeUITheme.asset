@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2f0a1119f8007845b4602945bcad265, type: 3}
+  m_Name: AnimeUITheme
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.UI.AnimeUITheme
+  glass: {r: 0.0627451, g: 0.09411765, b: 0.14901961, a: 1}
+  glassOpacity: 0.85
+  pearl: {r: 0.9647059, g: 0.9490196, b: 0.9137255, a: 1}
+  gold: {r: 0.8980392, g: 0.75686276, b: 0.42352942, a: 1}
+  cyan: {r: 0.29803923, g: 0.8784314, b: 1, a: 1}
+  hpTop: {r: 0.47843137, g: 0.9411765, b: 0.35686275, a: 1}
+  hpBottom: {r: 0.14117648, g: 0.72156864, b: 0.39607844, a: 1}
+  mp: {r: 0.29803923, g: 0.8784314, b: 1, a: 1}
+  slot: {r: 0.101960786, g: 0.14901961, b: 0.22352941, a: 1}
+  xp: {r: 0.8980392, g: 0.75686276, b: 0.42352942, a: 1}
+  textSecondary: {r: 0.72156864, g: 0.76862746, b: 0.8392157, a: 1}
+  danger: {r: 1, g: 0.41960785, b: 0.41960785, a: 1}
+  font: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  fontMaterial: {fileID: 2100000, guid: e1d07cd989b1dde4f845157e825d19b4, type: 2}
+  glassMaterial: {fileID: 2100000, guid: abd2d993c9ba80c4fb9302634a30426e, type: 2}
+  fadeTime: 0.2
+  slide: 28
+  circle: {fileID: 21300000, guid: 4d5ed6dda188f5243a83dca8ab4c0efa, type: 3}
+  ring: {fileID: 21300000, guid: 5dcba6fc9cd4277428f0e5ffaf436c2f, type: 3}
+  panel: {fileID: 21300000, guid: 7f6b7c22daa4fdf44a44cf305ca35c9c, type: 3}
+  panelLine: {fileID: 21300000, guid: 26189e15de320aa498fab25304f171d7, type: 3}
+  diamond: {fileID: 21300000, guid: b4f78bd6b838be24d870f4714fe57565, type: 3}
+  diamondLine: {fileID: 21300000, guid: eabde0baacbc24440a4db10c2ced5017, type: 3}
+  arrow: {fileID: 21300000, guid: dfa7ad5aece36c64bb1fd6300c0ac21e, type: 3}
+  star4: {fileID: 21300000, guid: 72ae20c58e26e57478493cd3744fea57, type: 3}
+  cornerFiligree: {fileID: 21300000, guid: a477abc9e5cb9e042a2129662c7d83a5, type: 3}
+  glowRadial: {fileID: 21300000, guid: a2de6dd89ef082446a810885730f9ca4, type: 3}
+  icons:
+  - {fileID: 21300000, guid: 79bc8403e95b3f64d8418764c61ad745, type: 3}
+  - {fileID: 21300000, guid: 9716d08a4ae6ca543b755c70e10b4d41, type: 3}
+  - {fileID: 21300000, guid: 7a2bd0220c0c5bd44b113320c1fd9eb6, type: 3}
+  - {fileID: 21300000, guid: 7edc663fca452c0429ae5301728c3c75, type: 3}
+  - {fileID: 21300000, guid: c1481b7a5fd6f5144be744a3f471b1b0, type: 3}
+  - {fileID: 21300000, guid: d9e7a7bfd8b474a4d9091700646ded8d, type: 3}
+  - {fileID: 21300000, guid: e4513f7e8443b4146a8a4d77d0d54f82, type: 3}
+  - {fileID: 21300000, guid: 6422bfea1c3c8e348b2815ca4c4d4640, type: 3}
+  - {fileID: 21300000, guid: fb5196e5797d00843b0ea73cb761a293, type: 3}
+  - {fileID: 21300000, guid: dba7d6bace5913247b527d435bdbe7ef, type: 3}
+  - {fileID: 21300000, guid: 1f4ce93f3479733488f50ed72ca2b540, type: 3}
+  - {fileID: 21300000, guid: ff917abde84741c4a8753f9e792a5d1f, type: 3}
+  - {fileID: 21300000, guid: 0b42bc8bb0181a840b9f1ee13a086a37, type: 3}
+  - {fileID: 21300000, guid: 9ac1106ef0f6ef3488a9fe36d7d4ae4e, type: 3}
+  - {fileID: 21300000, guid: edf54ac9ef6426340a8b9fe20fff9ece, type: 3}
+  - {fileID: 21300000, guid: c4a1a8b974c02124cbafe72986507c99, type: 3}
+  - {fileID: 21300000, guid: 1a105a01db32d934cbf0ef8de6e8e320, type: 3}
+  - {fileID: 21300000, guid: 42c0475a06cccf24e91c145bf616f85c, type: 3}
+  - {fileID: 21300000, guid: c1182c34951abaf40aeacb47b70dc85a, type: 3}
+  - {fileID: 21300000, guid: 87a3d3988a7e7f84f9f5ddccdafef0cf, type: 3}
+  - {fileID: 21300000, guid: 5b0caf78a1690b74abb1aa318bd0b834, type: 3}

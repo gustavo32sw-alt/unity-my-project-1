@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68263016f6f77f0409466027c24111cd, type: 3}
+  m_Name: mina
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Quests.QuestDefinition
+  questId: mina
+  title: Cristais de Pedraluz
+  regionName: Mina de Pedraluz
+  summary: "Borin precisa de cristais azul-gelo, que afloram perto da mina, al\xE9m da ponte do rio."
+  recommendedLevel: 4
+  prerequisiteQuestId: floresta
+  giverNpcId: borin
+  offerText: "Al\xE9m da ponte do rio, perto da mina, brotam cristais azul-gelo. Tr\xEAs bastam. N\xE3o bata neles."
+  turnInText: "Frios como a manh\xE3. Com isto eu fa\xE7o uma l\xE2mina que n\xE3o perde o fio."
+  objectives:
+  - type: 1
+    text: Colete cristais azul-gelo
+    targetId: cristal_gelo
+    count: 3
+  rewards:
+    xp: 180
+    gold: 50
+    items:
+    - displayName: "Min\xE9rio superficial"
+      itemId: surface_ore
+      count: 3
+      icon: {fileID: 0}

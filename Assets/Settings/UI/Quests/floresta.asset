@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68263016f6f77f0409466027c24111cd, type: 3}
+  m_Name: floresta
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Quests.QuestDefinition
+  questId: floresta
+  title: "O Guardi\xE3o de Musgo"
+  regionName: Floresta dos Sussurros
+  summary: "Os ecos da floresta est\xE3o mais ousados, e algo maior caminha entre eles."
+  recommendedLevel: 3
+  prerequisiteQuestId: valebruma
+  giverNpcId: lyra
+  offerText: "Os ecos est\xE3o descendo a trilha. Diminua o n\xFAmero deles e enfrente o que os lidera: o Guardi\xE3o de Musgo."
+  turnInText: "Ouvi a queda daqui. A guilda paga, e eu n\xE3o esque\xE7o."
+  objectives:
+  - type: 0
+    text: Derrote ecos da floresta
+    targetId: 
+    count: 3
+  - type: 0
+    text: "Enfrente o Guardi\xE3o de Musgo"
+    targetId: guardiao_musgo
+    count: 1
+  rewards:
+    xp: 150
+    gold: 40
+    items:
+    - displayName: "Fragmento de Ess\xEAncia"
+      itemId: essence_shard
+      count: 2
+      icon: {fileID: 0}

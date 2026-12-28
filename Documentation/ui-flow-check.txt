@@ -1,0 +1,131 @@
+OK
+OK    botão Servidores
+OK    botão Opções
+OK    botão Novo Jogo
+OK    botão Criar personagem
+OK    abriu a criação
+OK    botão Arcanista
+OK    criação mostra o mago com o traje e o cajado
+OK    botão Espadachim
+OK    trocar de classe veste o Espadachim
+OK    botão Cabelo
+OK    botão Opção 3
+OK    botão Cor 4
+OK    botão Olhos
+OK    botão Opção 4
+OK    botão Traje
+OK    botão Opção 2
+OK    botão Cor 6
+OK    botão Guardião
+OK    botão Iniciar Jornada
+OK    nome inválido não inicia
+OK    botão Iniciar Jornada
+OK    abriu o mundo
+OK    classe aplicada: HP 150, Aurora
+OK    jornada nova começa do zero
+OK    diálogo fechou: mira
+OK    valebruma = Active (esperado Active)
+OK    diálogo fechou: borin
+OK    chegou em Lote livre
+OK    chegou em Estalagem
+OK    chegou em Casa do moleiro
+OK    valebruma = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    diálogo fechou: mira
+OK    valebruma = Completed (esperado Completed)
+OK    recompensa: ouro 15, XP 60
+OK    diálogo fechou: mira
+OK    mercado = Active (esperado Active)
+OK    alvo de interação: Bilhete rasgado (atual: Bilhete rasgado)
+OK    alvo de interação: Caixote marcado (atual: Caixote marcado)
+OK    alvo de interação: Conversa abafada (atual: Conversa abafada)
+OK    mercado = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    diálogo fechou: mira
+OK    mercado = Completed (esperado Completed)
+OK    diálogo fechou: lyra
+OK    floresta = Active (esperado Active)
+OK    floresta = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    diálogo fechou: lyra
+OK    diálogo fechou: borin
+OK    mina = Active (esperado Active)
+OK    alvo de interação: Cristal azul-gelo (atual: Cristal azul-gelo)
+OK    alvo de interação: Cristal azul-gelo (atual: Cristal azul-gelo)
+OK    alvo de interação: Cristal azul-gelo (atual: Cristal azul-gelo)
+OK    mina = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    diálogo fechou: borin
+OK    diálogo fechou: eldric
+OK    ruinas = Active (esperado Active)
+OK    chegou em Entrada das ruínas
+OK    alvo de interação: Runa do portal (atual: Runa do portal)
+OK    alvo de interação: Runa do vigia (atual: Runa do vigia)
+OK    alvo de interação: Runa partida (atual: Runa partida)
+OK    ruinas = ReadyToTurnIn (esperado ReadyToTurnIn)
+OK    Tab abre, solta o cursor e pausa
+OK    botão Personagem
+OK    botão Missões
+OK    botão Mapa
+OK    botão Inventário
+OK    botão Habilidades
+OK    botão Configurações
+OK    preset Baixo
+OK    preset Médio
+OK    preset Alto
+OK    preset Ultra
+OK    seta da qualidade vai de Médio a Alto
+OK    sombra Ultra no preset Alto
+OK    sombras desligadas
+OK    bloom desliga na cena e não no asset
+OK    SSAO desliga
+OK    limite de 60 FPS sem VSync
+OK    trocar o preset descarta os ajustes finos
+OK    uma arma só, na mão: guardiao
+OK    escudo só com a armadura
+OK    tecla 1 mostra o ataque da classe
+OK    Espadachim sai da armadura e do escudo
+OK    Esc fecha e devolve o controle
+OK    J abre as missões
+OK    J fecha as missões
+OK    diálogo fechou: eldric
+OK    ruinas = Completed (esperado Completed)
+OK    XP 730, nível 4
+OK    tecla 3 cura e entra em recarga: vida 85
+OK    escudo é só do mago e não gasta nada
+OK    raio de cristal é só do mago e não gasta nada
+OK    voltou ao menu
+OK    botão Continuar
+OK    Continuar abre o mundo
+OK    ruinas = Completed (esperado Completed)
+OK    Continuar recupera missões, XP e personagem
+OK    uma arma só, na mão: arcanista
+OK    escudo só com a armadura
+OK    tecla 1 mostra o ataque da classe
+OK    o cristal vai à frente da mão em Attack: 0,54 m
+OK    o cristal vai à frente da mão em Heavy: 0,54 m
+OK    anéis do cajado giram
+OK    lobo líder pisa no chão
+OK    líder não vem antes dos menores
+OK    mago ataca com o cajado, sem golpe de espada
+OK    ataque do mago dispara o cristal
+OK    cristal acerta a matilha: 16 de dano
+OK    tecla 4 lança o Raio de Cristal
+OK    raio tem animação própria
+OK    raio sai do cajado
+OK    cristais brotam sob o alvo
+OK    raio acerta a matilha: 60 de dano
+OK    tecla 2 ergue o escudo
+OK    escudo tem pose de guarda (tocando Mage_Hammer_Idle, andar 0,00)
+OK    escudo acaba
+OK    matilha no NavMesh: 3/3
+OK    líder é maior e espera os dois menores
+OK    cada lobo tem a própria barra de vida
+OK    vida separada: menor 1,00 -> 0,89, líder 0,58 -> 0,58
+OK    clique do scroll foca um inimigo
+OK    câmera centraliza o inimigo focado (desvio 0,00)
+OK    segundo clique solta o foco
+OK    lobos correm e mordem: correu=True, bote=True, vida 85 -> 75
+OK    lobos tombam ao morrer
+OK    Tharok dorme até ser ferido
+OK    cristal acerta Tharok: 584/600
+OK    Tharok anda até o jogador e ataca
+OK    golpe de Tharok: vida 85 -> 57
+OK    Tharok pisa no chão
+OK    Tharok cai de joelhos

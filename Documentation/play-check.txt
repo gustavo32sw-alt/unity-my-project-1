@@ -1,0 +1,12 @@
+OK
+      entrada: teclado ligado=True, W=False, foco=True, tempo x1
+OK    parado: 0,0 m/s (esperado 0,0), animação Idle=True, 86 fps, tornozelo mais baixo 0,06 m, posição (0.00, 16.01, -90.00)
+OK    andar: 3,5 m/s (esperado 3,5), animação Walk=True, 92 fps, tornozelo mais baixo 0,07 m, posição (0.00, 14.83, -79.47)
+OK    correr: 7,0 m/s (esperado 7,0), animação Walk=True, 94 fps, tornozelo mais baixo 0,07 m, posição (0.00, 12.55, -58.43)
+OK    pular: 0,0 m/s (esperado 0,0), animação Air=True, 77 fps, tornozelo mais baixo 0,08 m, posição (0.00, 13.54, -58.43)
+OK    aterrissar: 0,0 m/s (esperado 0,0), animação Idle=True, 85 fps, tornozelo mais baixo 0,06 m, posição (0.00, 12.55, -58.43)
+      vila: 109 fps na mediana, 96 nos 5% piores
+      mercado: 103 fps na mediana, 90 nos 5% piores
+      floresta: 121 fps na mediana, 103 nos 5% piores
+      mina: 142 fps na mediana, 122 nos 5% piores
+      ruínas: 146 fps na mediana, 125 nos 5% piores

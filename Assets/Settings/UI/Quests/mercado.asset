@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68263016f6f77f0409466027c24111cd, type: 3}
+  m_Name: mercado
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Quests.QuestDefinition
+  questId: mercado
+  title: Rumores no Mercado
+  regionName: Mercado das Sombras
+  summary: "H\xE1 gente acampada a oeste vendendo o que n\xE3o devia. Mira quer saber o que dizem por l\xE1."
+  recommendedLevel: 2
+  prerequisiteQuestId: valebruma
+  giverNpcId: mira
+  offerText: "Tem um acampamento a oeste que n\xE3o gosta de lanternas. V\xE1, escute e n\xE3o compre nada."
+  turnInText: "Pedra azul, homens sem nome e um guardi\xE3o na floresta? Isso explica o sil\xEAncio das trilhas."
+  objectives:
+  - type: 3
+    text: Chegue ao Mercado das Sombras
+    targetId: shadow_market
+    count: 1
+  - type: 1
+    text: Investigue os rumores
+    targetId: rumor
+    count: 3
+  rewards:
+    xp: 90
+    gold: 25
+    items: []

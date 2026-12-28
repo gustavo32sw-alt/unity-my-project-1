@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f24a21d3b37be1744ae94985ff883d82, type: 3}
+  m_Name: Q01
+  m_EditorClassIdentifier: Assembly-CSharp::QuestDef
+  id: Q01
+  title: Uma nova jornada
+  description: "A caravana deixou voc\xEA em Valebruma. Conhe\xE7a quem mant\xE9m a vila de p\xE9."
+  requires: 
+  anyObjective: 0
+  objectives:
+  - text: Fale com Mira na taverna
+    key: talk:mira
+    count: 1
+    npc: 
+  - text: Fale com Borin na ferraria
+    key: talk:borin
+    count: 1
+    npc: 
+  - text: Fale com Lyra no posto da guilda
+    key: talk:lyra
+    count: 1
+    npc: 
+  coins: 0
+  revealsLocation: village

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a9b9d42cd1f27642bdcd57a93636747, type: 3}
+  m_Name: borin
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDef
+  npc: borin
+  displayName: Borin
+  entries:
+  - quest: Q01
+    state: 2
+    lines:
+    - Borin. Se dobra, quebra ou enferruja, passa por mim.
+    - "Se a mina parar, nossa vila para junto. Traga min\xE9rio e eu preparo o que a expedi\xE7\xE3o precisa."
+  - quest: Q02
+    state: 3
+    lines:
+    - "Trouxe material? Madeira \xE9 comigo. Erva, com a Mira."
+  - quest: Q02
+    state: 2
+    lines:
+    - "Quatro feixes de madeira leve. Procure galhos ca\xEDdos perto das \xE1rvores; n\xE3o precisa derrubar nenhuma."
+  - quest: Q03
+    state: 2
+    lines:
+    - "Na floresta, mantenha a trilha \xE0 vista."
+  - quest: Q05
+    state: 4
+    lines:
+    - "Eldric marcou a mina no seu mapa? As minhas ferramentas ficaram l\xE1 dentro. Ainda estamos vendo como abrir a passagem."
+  fallback:
+  - "Cuidado com a brasa. Ela n\xE3o pede licen\xE7a."

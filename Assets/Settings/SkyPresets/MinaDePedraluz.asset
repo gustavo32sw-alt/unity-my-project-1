@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79e21849a0c55df44b6fb5a956ca3b68, type: 3}
+  m_Name: MinaDePedraluz
+  m_EditorClassIdentifier: Assembly-CSharp::Eldren.Environment.SkyPreset
+  zenithColor: {r: 0.18, g: 0.5, b: 0.88, a: 1}
+  midColor: {r: 0.48, g: 0.76, b: 0.96, a: 1}
+  horizonColor: {r: 0.84, g: 0.94, b: 0.99, a: 1}
+  groundColor: {r: 0.42, g: 0.48, b: 0.54, a: 1}
+  horizonHeight: 0
+  horizonSmoothness: 0.34
+  zenithSmoothness: 0.55
+  horizonGlowColor: {r: 0.88, g: 0.96, b: 1, a: 1}
+  horizonGlowIntensity: 0.18
+  horizonGlowPower: 6
+  sunColor: {r: 1, g: 0.99, b: 0.94, a: 1}
+  sunIntensity: 1.85
+  sunHaloColor: {r: 0.85, g: 0.94, b: 1, a: 1}
+  sunHaloIntensity: 0.45
+  cloudLitColor: {r: 1, g: 1, b: 1, a: 1}
+  cloudShadowColor: {r: 0.66, g: 0.78, b: 0.9, a: 1}
+  cloudCoverage: 0.34
+  cloudScale: 2.5
+  cloudSpeed: {x: 0.018, y: 0.007}
+  starsColor: {r: 0.95, g: 0.97, b: 1, a: 1}
+  starsIntensity: 0
+  directionalLightColor: {r: 1, g: 0.98, b: 0.93, a: 1}
+  directionalLightIntensity: 1.5
+  overrideLightRotation: 0
+  directionalLightEuler: {x: 40, y: -30, z: 0}
+  fogColor: {r: 0.82, g: 0.92, b: 0.98, a: 1}
+  overrideFogDensity: 0
+  fogDensity: 0.004
+  overrideAmbientLight: 1
+  ambientSkyColor: {r: 0.46, g: 0.7, b: 0.94, a: 1}
+  ambientEquatorColor: {r: 0.78, g: 0.88, b: 0.96, a: 1}
+  ambientGroundColor: {r: 0.35, g: 0.4, b: 0.46, a: 1}
+  toonShadowTint: {r: 0.36, g: 0.48, b: 0.65, a: 1}
+  toonShadowInfluence: 1

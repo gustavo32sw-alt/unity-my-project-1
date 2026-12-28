@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a9b9d42cd1f27642bdcd57a93636747, type: 3}
+  m_Name: mira
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDef
+  npc: mira
+  displayName: Mira
+  entries:
+  - quest: Q01
+    state: 2
+    lines:
+    - "Chegou com a caravana, n\xE3o foi? Eu sou Mira. A sopa \xE9 rala, mas \xE9 quente."
+    - "Valebruma sempre precisa de m\xE3os dispostas. Voc\xEA pode come\xE7ar na ferraria, no mercado ou na trilha."
+    - "Fale com Borin, na ferraria do outro lado da pra\xE7a, e com Lyra, no posto da guilda."
+  - quest: Q02
+    state: 3
+    lines:
+    - "Vejo que voc\xEA n\xE3o voltou de m\xE3os vazias."
+    - "Erva fica comigo; madeira \xE9 com o Borin. Quem receber, paga."
+  - quest: Q02
+    state: 2
+    lines:
+    - "Preciso de quatro ervas-bruma. Elas crescem perto das hortas e das cercas, com bot\xF5es claros."
+    - Se preferir, Borin compra madeira, e a guilda paga quem se sai bem no campo de treino.
+  - quest: Q03
+    state: 2
+    lines:
+    - "Vai passar do port\xE3o? Ent\xE3o volte antes do caldo esfriar."
+  - quest: Q04
+    state: 2
+    lines:
+    - "Os ca\xE7adores bebiam naquela mesa. Deixaram a conta aberta; eles nunca fazem isso."
+  - quest: Q05
+    state: 2
+    lines:
+    - "Eldric quase n\xE3o sai do arquivo. Bata com for\xE7a."
+  - quest: Q05
+    state: 3
+    lines:
+    - "Tire essa coisa de perto da minha lou\xE7a. Leve logo para o Eldric."
+  fallback:
+  - "Entre, sente. Aqui ningu\xE9m fica de p\xE9 sem motivo."
